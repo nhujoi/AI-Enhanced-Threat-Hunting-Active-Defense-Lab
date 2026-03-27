@@ -1,0 +1,5 @@
+// log raw tu wazuh
+
+
+{"timestamp":"2026-03-26T07:21:34.320","agent":{"name":"DESKTOP-7PAVTBO"},"data":{"win":{"system":{"providerName":"Microsoft-Windows-Sysmon","eventID":"10"},"eventdata":{"sourceImage":"C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26010.5-0\\MsMpEng.exe","targetImage":"C:\\Windows\\system32\\lsass.exe","grantedAccess":"0x1410","callTrace":"C:\\Windows\\SYSTEM32\\ntdll.dll+9da64|mpengine.dll+7509ed"}}}}
+{"timestamp":"2026-03-26T07:18:31.239","agent":{"name":"DESKTOP-7PAVTBO"},"data":{"win":{"system":{"providerName":"Microsoft-Windows-Sysmon","eventID":"10"},"eventdata":{"sourceImage":"C:\\Windows\\system32\\taskhostw.exe","targetImage":"C:\\Windows\\system32\\lsass.exe","grantedAccess":"0x1410","callTrace":"C:\\Windows\\SYSTEM32\\ntdll.dll+9da64|shcore.dll+3cf32"}}}}

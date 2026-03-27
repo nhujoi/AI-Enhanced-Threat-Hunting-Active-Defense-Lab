@@ -1,0 +1,20 @@
+[
+    {
+        "timestamp": "2026-03-26T07:21:34.320",
+        "agent_name": "DESKTOP-7PAVTBO",
+        "event_id": "10",
+        "source_image": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26010.5-0\\MsMpEng.exe",
+        "target_image": "C:\\Windows\\system32\\lsass.exe",
+        "granted_access": "0x1410",
+        "call_trace": "C:\\Windows\\SYSTEM32\\ntdll.dll+9da64|mpengine.dll+7509ed"
+    },
+    {
+        "timestamp": "2026-03-26T07:18:31.239",
+        "agent_name": "DESKTOP-7PAVTBO",
+        "event_id": "10",
+        "source_image": "C:\\Windows\\system32\\taskhostw.exe",
+        "target_image": "C:\\Windows\\system32\\lsass.exe",
+        "granted_access": "0x1410",
+        "call_trace": "C:\\Windows\\SYSTEM32\\ntdll.dll+9da64|shcore.dll+3cf32"
+    }
+]
